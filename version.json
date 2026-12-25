@@ -1,0 +1,24 @@
+{
+  "version": "0.1.5",
+  "notes": "Lektionen zu jeder Farbe und Übersicht der Schlüsselwörter",
+  "date": "2026-12-25",
+  "windows": {
+    "parts": [
+      "windows-0.1.5.zip.01",
+      "windows-0.1.5.zip.02",
+      "windows-0.1.5.zip.03",
+      "windows-0.1.5.zip.04"
+    ],
+    "size": 298870689,
+    "sha256": "ec5fb44f3ea72ce4196e009a8e9b29682ee21a5914d653a7bf0b022c2cb69b58"
+  },
+  "android": {
+    "parts": [
+      "android-0.1.5.apk.01",
+      "android-0.1.5.apk.02",
+      "android-0.1.5.apk.03"
+    ],
+    "size": 199619344,
+    "sha256": "1915adeede84c21ed9b1c86de4ad72d757e6315437b84052a22a8b93dd750108"
+  }
+}
