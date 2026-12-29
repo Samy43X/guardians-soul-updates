@@ -1,0 +1,27 @@
+{
+  "version": "0.1.11",
+  "notes": "Neue sanfte Klänge, fünf neue Begleiter und eine schönere Oberfläche. Alle Realmcall-Decks sind neu zusammengestellt und enthalten Promokarten, fünfzehn Karten sind stärker und die Farben ausgeglichener. Die Neujahrsgeschichte ist festlich geschmückt.",
+  "date": "2026-12-29",
+  "windows": {
+    "parts": [
+      "windows-0.1.11.zip.01",
+      "windows-0.1.11.zip.02",
+      "windows-0.1.11.zip.03",
+      "windows-0.1.11.zip.04",
+      "windows-0.1.11.zip.05",
+      "windows-0.1.11.zip.06"
+    ],
+    "size": 477370762,
+    "sha256": "abe6e08d4993a2e7ab37b7e2ff946b532da61ce4dabf42e858f6496736f8c5c7"
+  },
+  "android": {
+    "parts": [
+      "android-0.1.11.apk.01",
+      "android-0.1.11.apk.02",
+      "android-0.1.11.apk.03",
+      "android-0.1.11.apk.04"
+    ],
+    "size": 301793993,
+    "sha256": "08770b8013a611cb57582982f910ae18236b8f04a066366b9e60d3a96f1918c4"
+  }
+}
